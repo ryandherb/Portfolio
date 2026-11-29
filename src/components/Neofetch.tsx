@@ -61,3 +61,20 @@ export function Contact() {
         </div>
     );
 }
+
+
+
+export function SingleLink({ label }: { label: string }) {
+    const links = profile.links.filter(link => link.label === label);
+
+    return (
+        <div>
+            {links.map((l) => (
+                <div key={l.label}>
+                    {l.label.padEnd(9)}
+                    <a className="termAnchor" href={l.url} target="_blank" rel="noreferrer">{l.url}</a>
+                </div>
+            ))}
+        </div>
+    )
+}

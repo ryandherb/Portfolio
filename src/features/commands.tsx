@@ -3,7 +3,7 @@ import CmdLink from '../components/CmdLink';
 import type FileSystem from './FileSystem';
 import type { DirNode, FsNode } from './FileSystem';
 import { profile } from '../content/profile';
-import { Neofetch, Contact } from '../components/Neofetch';
+import { Neofetch, Contact, SingleLink } from '../components/Neofetch';
 
 export type Tone = 'dim' | 'error' | 'accent';
 
@@ -226,6 +226,7 @@ export const commands: Command[] = [
 
             ctx.print(rows.join('\n'));
             ctx.print(`${cal.totalContributions} contributions in the last year`, 'accent');
+            ctx.print(<SingleLink label="github"/>);
         }
     },
     {
