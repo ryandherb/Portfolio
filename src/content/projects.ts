@@ -43,7 +43,7 @@ export const flingboar: FileContents = {
         role: 'Creator',
         date: 'Jan 2026 - Present',
         stack: ['Java', 'C', 'Python'],
-        links: [{ label: 'channel', url: 'https://www.youtube.com/@flingboar3179' }], 
+        links: [{ label: 'channel', url: 'https://www.youtube.com/@flingboar3179' }],
     },
     content: `
 I've always been a big fan of educational YouTube channels. From VSauce to 3Blue1Brown, I think that 'edutainment'
@@ -107,6 +107,28 @@ Using predictive mathematical modeling, "soft" life-factors and agentic reasonin
 find their best NextMove.
 `,
 };
+
+export const keithWatch: FileContents = {
+    title: 'KeithWatch',
+    summary: 'Ani-Cli GUI',
+    meta: {
+        role: 'Creator',
+        date: 'November 2026',
+        stack: ['React'],
+        links: [{ label: 'Repo', url: 'https://github.com/ryandherb/keithwatch' }]
+    },
+    content: `
+Ani-cli is a terminal tool that allows you to find and watch anime from a collection of multiple sites.     
+The project started with a simple frustration: I enjoyed the functionality of ani-cli, but I wanted a more accessible interface than 
+working directly in the terminal. So I decided to build one myself, while adding features and quality-of-life improvements along the way.
+
+This turned into a much larger project that I initially expected, and gave me an opportunity to explore
+application design, building around an existing system, and interfacing with the terminal in a web app.
+
+Using mock terminal interfaces, the app is able to directly call and report ani-cli commands and present them
+in a usable way. 
+`
+}
 
 export const secret: FileContents = {
     title: '.secret',
