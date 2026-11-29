@@ -1,5 +1,5 @@
 import Resume from '../documents/resume1027.pdf';
-import { about, experience, degreeAuditPlus, flingboar, nextMove, secret } from '../content/projects';
+import { about, experience, degreeAuditPlus, flingboar, nextMove, keithWatch, secret } from '../content/projects';
 
 export interface FileMeta {
     role?: string;
@@ -52,8 +52,9 @@ const home: DirNode = {
             label: 'projects',
             children: [
                 { type: 'file', label: 'flingboar.txt', content: flingboar },
-                { type: 'file', label: 'nisd_hacks.txt', content: degreeAuditPlus },
-                { type: 'file', label: 'hoop_finder.txt', content: nextMove },
+                { type: 'file', label: 'degree_audit_plus.rtf', content: degreeAuditPlus },
+                { type: 'file', label: 'nextmove.odt', content: nextMove },
+                { type: 'file', label: 'keithwatch.md', content: keithWatch }
             ],
         },
         { type: 'file', label: '.secret', content: secret, hidden: true },
